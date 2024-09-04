@@ -1,3 +1,4 @@
+"""internal"""
 import sys
 
 import tomllib
