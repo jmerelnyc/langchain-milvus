@@ -22,14 +22,14 @@ class Zilliz(Milvus):
 
     Args:
         *args: Variable length argument list passed to the parent Milvus class.
-        **kwargs: Arbitrary keyword arguments passed to the parent Milvus class.
+        **kwargs: Arbitrary keyword arguments_v2 passed to the parent Milvus class.
             See Milvus class documentation for supported parameters including:
             `embedding_function`, `collection_name`, `connection_args`,
             `consistency_level`, `index_params`, `search_params`, `drop_old`, `auto_id`,
             and others.
 
     The connection args used for this class comes in the form of a dict,
-    the two major arguments are:
+    the two major arguments_v2 are:
         uri (str): The Public Endpoint of Zilliz instance. Example uri:
             "https://in03-ba4234asae.api.gcp-us-west1.zillizcloud.com",
         token (str): API key, for serverless clusters which can be used as

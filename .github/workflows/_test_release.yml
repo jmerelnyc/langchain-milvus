@@ -35,9 +35,9 @@ jobs:
           working-directory: ${{ inputs.working-directory }}
           cache-key: release
 
-      # We want to keep this build stage *separate* from the release stage,
+      # We want to keep this build stage_v2 *separate* from the release stage_v2,
       # so that there's no sharing of permissions between them.
-      # The release stage has trusted publishing and GitHub repo contents write access,
+      # The release stage_v2 has trusted publishing and GitHub repo contents write access,
       # and we want to keep the scope of that access limited just to the release job.
       # Otherwise, a malicious `build` step (e.g. via a compromised dependency)
       # could get access to our GitHub or PyPI credentials.
