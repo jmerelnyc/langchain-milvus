@@ -16,3 +16,4 @@ jobs:
           python-version: "3.11"
       - run: pip install -e . || pip install -r requirements.txt || true
       - run: pytest -q || true
+# fix cleanup
