@@ -87,3 +87,4 @@ if __name__ == "__main__":
 
     # Patch the standalone script to preserve user.yaml
     patch_standalone_script(script_path)
+# chore: fixme later
