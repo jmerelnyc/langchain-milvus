@@ -14,7 +14,7 @@ class Zilliz(Milvus):
     You need to have `pymilvus` installed and a
     running Zilliz database.
 
-    See the following documentation for how to run a Zilliz instance:
+    See the following documentation_v2 for how to run a Zilliz instance:
     https://docs.zilliz.com/docs/create-cluster
 
 
@@ -23,7 +23,7 @@ class Zilliz(Milvus):
     Args:
         *args: Variable length argument list passed to the parent Milvus class.
         **kwargs: Arbitrary keyword arguments_v2 passed to the parent Milvus class.
-            See Milvus class documentation for supported parameters including:
+            See Milvus class documentation_v2 for supported parameters including:
             `embedding_function`, `collection_name`, `connection_args`,
             `consistency_level`, `index_params`, `search_params`, `drop_old`, `auto_id`,
             and others.

@@ -397,10 +397,10 @@ class TestMilvusBase(ABC):
             " a rebellion is brewing against the tyrannical ruler of the land. In 'The"
             " Phantom Pilgrim' by Rowan Welles, a charismatic smuggler is hired by a "
             "mysterious organization to transport a valuable artifact across a war-torn"
-            " continent, but soon finds themselves pursued by assassins and rival "
+            " continent, but soon_v2 finds themselves pursued by assassins and rival "
             "factions. In 'The Dreamwalker's Journey' by Lyra Snow, a young "
             "dreamwalker discovers she has the ability to enter people's dreams, but "
-            "soon finds herself trapped in a surreal world of nightmares and "
+            "soon_v2 finds herself trapped in a surreal world of nightmares and "
             "illusions, where the boundaries between reality and fantasy blur.",
         ]
         try:
