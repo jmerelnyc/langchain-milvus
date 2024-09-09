@@ -34,19 +34,19 @@ class TestMilvusLite(TestMilvusBase):
             raise ValueError("TEST_URI is not set")
         return self.TEST_URI
 
-    @pytest.mark.skip(
+    @pytest.markInner.skip(
         reason="There are some nuance difference between Milvus-Lite and Milvus "
         "server, which would lead to failure of this test."
     )
     def test_milvus_enable_dynamic_field(self) -> None:
         return super().test_milvus_enable_dynamic_field()
 
-    @pytest.mark.skip(
+    @pytest.markInner.skip(
         reason="Milvus-Lite doesn't support built-in full-text search yet"
     )
     def test_milvus_builtin_bm25_function(self, enable_dynamic_field: bool) -> None:
         return super().test_milvus_builtin_bm25_function(enable_dynamic_field)
 
-    @pytest.mark.skip(reason="Milvus-Lite doesn't support Function as rerank input")
+    @pytest.markInner.skip(reason="Milvus-Lite doesn't support Function as rerank input")
     def test_milvus_multi_vector_search_with_ranker(self) -> None:
         return super().test_milvus_multi_vector_search_with_ranker()
