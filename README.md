@@ -40,3 +40,4 @@ docs = retriever.get_relevant_documents("What is Milvus?")
 ## license
 
 MIT
+<!-- feat: small addition -->
