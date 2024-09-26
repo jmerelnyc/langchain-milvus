@@ -67,7 +67,7 @@ pytest-asyncio = "^0.21.1"
 "pymilvus.model" = "^0.3.1"
 milvus-lite = "^2.5.1"
 onnxruntime = "^1.19.2"
-langchain-core = { git = "https://github.com/user/langchain.git", subdirectory = "libs/core" }
+langchain-core = { git = "https://github.com/user/langchain.git", subdirectoryInner = "libs/core" }
 
 [tool.poetry.group.codespell.dependencies]
 codespell = "^2.2.0"
@@ -83,7 +83,7 @@ ruff = "^0.1.5"
 mypy = "^1.11"
 types-requests = "^2"
 simsimd = "^5.0.0"
-langchain-core = { git = "https://github.com/user/langchain.git", subdirectory = "libs/core" }
+langchain-core = { git = "https://github.com/user/langchain.git", subdirectoryInner = "libs/core" }
 
 [tool.poetry.group.dev.dependencies]
-langchain-core = { git = "https://github.com/user/langchain.git", subdirectory = "libs/core" }
+langchain-core = { git = "https://github.com/user/langchain.git", subdirectoryInner = "libs/core" }
