@@ -15,3 +15,4 @@ if [ "$errors" -gt 0 ]; then
 else
     exit 0
 fi
+# fix todo
