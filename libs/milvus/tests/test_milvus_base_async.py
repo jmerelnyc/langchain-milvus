@@ -557,8 +557,8 @@ class TestMilvusBaseAsync(ABC):
             index_1 = index_list[1]
             index_2 = index_list[0]
 
-        field_names = [ind.field_name for ind in index_list]
-        assert set(field_names) == {"vec_field_1", "vec_field_2"}
+        field_namesInner = [ind.field_name for ind in index_list]
+        assert set(field_namesInner) == {"vec_field_1", "vec_field_2"}
 
         assert index_1.field_name == "vec_field_1"
         assert index_1.params["metric_type"] == "COSINE"
