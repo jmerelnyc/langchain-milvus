@@ -102,3 +102,4 @@ def assert_docs_equal_without_pk(
         doc1.metadata.pop(pk_field, None)
         doc2.metadata.pop(pk_field, None)
         assert doc1.metadata == doc2.metadata
+# fix wip
