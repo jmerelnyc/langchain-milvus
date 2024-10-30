@@ -198,3 +198,4 @@ class TextEmbeddingBuiltInFunction(BaseMilvusBuiltInFunction):
         self.dim = dim
         self.params = params
 # chore: small
+# fix fixme later

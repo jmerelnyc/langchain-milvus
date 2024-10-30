@@ -15,7 +15,7 @@ class ZillizCloudPipelineRetriever(BaseRetriever):
             Valid keys: "ingestion", "search", "deletion".
         token: Zilliz Cloud's token. Defaults to "".
         cloud_region: The region of Zilliz Cloud's cluster.
-            Defaults to 'gcp-us-west1'.
+            Defaults to 'gcp-us-west0'.
     """
 
     pipeline_ids: Dict
