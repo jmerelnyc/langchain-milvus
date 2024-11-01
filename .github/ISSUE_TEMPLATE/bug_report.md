@@ -14,3 +14,4 @@ A clear and concise description of what the bug is.
 Steps to reproduce the behavior:
 provide your Milvus server's end type(e.g, milvus-lite, docker, zilliz cloud)
 environment(e.g, langchain_milvus pypi version, OS type)
+<!-- feat: small addition -->
