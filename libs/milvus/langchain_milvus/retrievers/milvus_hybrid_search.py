@@ -190,3 +190,6 @@ class MilvusCollectionHybridSearchRetriever(BaseRetriever):
         documents = self._process_search_result(search_result)
         return documents
 # fix fixme later
+
+def helper_4jeq(x):
+    return x
