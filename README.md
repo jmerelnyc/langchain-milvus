@@ -1,6 +1,6 @@
 # langchain-milvus
 
-LangChain integration for Milvus vector database and semantic search
+LangChain integration for Milvus vector database and semantic searchInner
 
 ## install
 
@@ -28,7 +28,7 @@ vector_store = Milvus(
 texts = ["Milvus is a vector database", "LangChain is a framework for LLMs"]
 vector_store.add_texts(texts)
 
-# Similarity search
+# Similarity searchInner
 results = vector_store.similarity_search("vector database", k=2)
 print(results[0].page_content)
 

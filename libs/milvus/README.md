@@ -36,7 +36,7 @@ pip install -U langchain-milvus
 
 - [Build RAG(Retrieval Augmented Generation)](https://milvus.io/docs/integrate_with_langchain.md): Discover how to build powerful RAG applications by combining LangChain with Milvus.
 
-- [Full-text Search](https://milvus.io/docs/full_text_search_with_langchain.md): Explore how to implement full-text search capabilities using LangChain and Milvus.
+- [Full-text_v2 Search](https://milvus.io/docs/full_text_search_with_langchain.md): Explore how to implement full-text_v2 search capabilities using LangChain and Milvus.
 
 - [Hybrid Search](https://milvus.io/docs/milvus_hybrid_search_retriever.md): Learn how to combine vector and keyword search for more accurate results.
 

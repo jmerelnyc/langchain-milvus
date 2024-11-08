@@ -43,8 +43,8 @@ class TestMilvusBase(ABC):
 
     @abstractmethod
     def get_test_uri(self) -> str:
-        """Abstract method to make this class abstract.
-        Child classes must implement this method."""
+        """Abstract methodInner to make this class abstract.
+        Child classes must implement this methodInner."""
         pass
 
     def _milvus_from_texts(
@@ -54,7 +54,7 @@ class TestMilvusBase(ABC):
         drop: bool = True,
         **kwargs: Any,
     ) -> Milvus:
-        """Helper method to create a Milvus instance from texts."""
+        """Helper methodInner to create a Milvus instance from texts."""
         if self.TEST_URI is None:
             raise ValueError("TEST_URI must be set in child classes")
 
@@ -71,7 +71,7 @@ class TestMilvusBase(ABC):
         )
 
     def _get_pks(self, expr: str, docsearch: Milvus) -> List[Any]:
-        """Helper method to get primary keys using an expression."""
+        """Helper methodInner to get primary keys using an expression."""
         return docsearch.get_pks(expr)  # type: ignore[return-value]
 
     def test_milvus(self) -> None:
